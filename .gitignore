@@ -1,0 +1,26 @@
+# Ignore generated archives
+archive/*.tar.gz
+
+# Ignore log outputs
+logs/*.txt
+logs/*.log
+
+
+# Keep small test files in scan_targets for demonstration
+!scan_targets/.gitkeep
+!scan_targets/debug.log
+!scan_targets/error.log
+!scan_targets/notes.txt
+!scan_targets/report1.csv
+!scan_targets/secret.key
+!scan_targets/junkfile.bin
+!scan_targets/backup.tar.gz
+
+# Keep placeholders in archive and logs folders
+!archive/.gitkeep
+!logs/.gitkeep
+
+# Swap files / temporary editor files
+*~
+*.swp
+
